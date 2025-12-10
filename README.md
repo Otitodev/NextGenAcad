@@ -1,0 +1,1 @@
+## This Repo contains all my code and projects completed during my time at NextGen Academy ## 
