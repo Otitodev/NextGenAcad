@@ -1,0 +1,70 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Air Jordans",
+      "description": "Classic basketball sneakers with iconic design",
+      "price": 500,
+      "category": "Footwear",
+      "imageUrl": "https://picsum.photos/300/250?random=1",
+      "inStock": true,
+      "rating": 5,
+      "properties": [{ "name": "color", "value": "Red/Black" }, { "name": "weight", "value": "350g" }]
+    },
+    {
+      "id": 2,
+      "name": "Nike Dunk",
+      "description": "Retro-inspired low-top sneakers",
+      "price": 350,
+      "category": "Footwear",
+      "imageUrl": "https://picsum.photos/300/250?random=2",
+      "inStock": true,
+      "rating": 4,
+      "properties": [{ "name": "color", "value": "White/Blue" }, { "name": "weight", "value": "320g" }]
+    },
+    {
+      "id": 3,
+      "name": "Adidas Yeezy",
+      "description": "Modern design with Boost technology",
+      "price": 450,
+      "category": "Footwear",
+      "imageUrl": "https://picsum.photos/300/250?random=3",
+      "inStock": false,
+      "rating": 5,
+      "properties": [{ "name": "color", "value": "Cream" }, { "name": "weight", "value": "380g" }]
+    },
+    {
+      "id": 4,
+      "name": "Puma RS-X",
+      "description": "Chunky retro runner with bold colors",
+      "price": 280,
+      "category": "Footwear",
+      "imageUrl": "https://picsum.photos/300/250?random=4",
+      "inStock": true,
+      "rating": 4,
+      "properties": [{ "name": "color", "value": "Multi" }, { "name": "weight", "value": "400g" }]
+    },
+    {
+      "id": 5,
+      "name": "New Balance 550",
+      "description": "Classic court shoe with premium leather",
+      "price": 320,
+      "category": "Footwear",
+      "imageUrl": "https://picsum.photos/300/250?random=5",
+      "inStock": true,
+      "rating": 4,
+      "properties": [{ "name": "color", "value": "White/Green" }, { "name": "weight", "value": "340g" }]
+    },
+    {
+      "id": 6,
+      "name": "Converse Chuck 70",
+      "description": "Timeless canvas high-top sneakers",
+      "price": 180,
+      "category": "Footwear",
+      "imageUrl": "https://picsum.photos/300/250?random=6",
+      "inStock": true,
+      "rating": 5,
+      "properties": [{ "name": "color", "value": "Black" }, { "name": "weight", "value": "280g" }]
+    }
+  ]
+}

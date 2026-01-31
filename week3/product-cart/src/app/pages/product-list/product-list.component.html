@@ -1,0 +1,15 @@
+<app-search-input (searchChange)="onSearch($event)"></app-search-input>
+
+<main class="product-grid">
+  @for (product of filteredProducts; track product.id) {
+    <app-product-card
+      [product]="product"
+      [isSelected]="isSelected(product)"
+      (productClick)="onProductClick($event)"
+    ></app-product-card>
+  }
+
+  @if (filteredProducts.length === 0) {
+    <p class="no-products">No products found</p>
+  }
+</main>

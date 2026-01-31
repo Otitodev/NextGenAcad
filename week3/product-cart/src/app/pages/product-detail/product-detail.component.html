@@ -1,0 +1,39 @@
+@if (loading) {
+  <div class="loading">Loading product...</div>
+} @else if (product) {
+  <div class="product-detail">
+    <a routerLink="/products" class="back-link">← Back to Products</a>
+
+    <div class="product-content">
+      <img [src]="product.imageUrl" [alt]="product.name" />
+
+      <div class="product-info">
+        <span class="category">{{ category }}</span>
+        <h1>{{ product.name }}</h1>
+        <p class="description">{{ product.description }}</p>
+        <p class="price">{{ product.price | currency }}</p>
+        <p class="rating">Rating: {{ product.rating }}/5</p>
+        <p class="stock" [class.out-of-stock]="!product.inStock">
+          {{ product.inStock ? 'In Stock' : 'Out of Stock' }}
+        </p>
+
+        <div class="properties">
+          <h3>Properties</h3>
+          @for (prop of product.properties; track prop.name) {
+            <p>{{ prop.name }}: {{ prop.value }}</p>
+          }
+        </div>
+
+        <button
+          class="add-to-cart"
+          (click)="addToCart()"
+          [disabled]="isInCart() || !product.inStock"
+        >
+          {{ isInCart() ? 'In Cart' : 'Add to Cart' }}
+        </button>
+      </div>
+    </div>
+  </div>
+} @else {
+  <div class="not-found">{{ error || 'Product not found' }}</div>
+}

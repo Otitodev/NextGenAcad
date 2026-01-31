@@ -1,0 +1,10 @@
+<nav class="navbar">
+  <a routerLink="/products" class="logo">NextGen Store</a>
+  <div class="nav-links">
+    <a routerLink="/products" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Products</a>
+    <a routerLink="/products/new" routerLinkActive="active">Add Product</a>
+    <a routerLink="/cart" routerLinkActive="active" class="cart-link">
+      Cart ({{ cartCount }})
+    </a>
+  </div>
+</nav>

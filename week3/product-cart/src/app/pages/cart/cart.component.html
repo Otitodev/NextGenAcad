@@ -1,0 +1,17 @@
+<div class="cart-container">
+  <h1>Your Cart</h1>
+
+  @if (cartItems.length === 0) {
+    <p class="empty-cart">Your cart is empty</p>
+    <a routerLink="/products" class="continue-shopping">Continue Shopping</a>
+  } @else {
+    <ul class="cart-list">
+      @for (item of cartItems; track item.id) {
+        <li>
+          <span>{{ item.name }}</span>
+          <button (click)="removeItem(item.id)">Remove</button>
+        </li>
+      }
+    </ul>
+  }
+</div>
